@@ -1,0 +1,101 @@
+.macro-puzzle-results {
+  display: flex;
+  justify-content: center;
+  padding: 2rem 0;
+}
+
+.macro-puzzle-results-card {
+  max-width: 520px;
+  width: 100%;
+  background-color: #252525;
+  border: 2px solid #d4af37;
+  border-radius: 12px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+}
+
+.macro-puzzle-results-trophy {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.macro-puzzle-results-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #d4af37;
+  margin: 0 0 0.25rem 0;
+}
+
+.macro-puzzle-results-subtitle {
+  font-size: 1rem;
+  color: #b0b0b0;
+  margin: 0 0 1.25rem 0;
+}
+
+.macro-puzzle-results-score {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #4a9c4a;
+  margin-bottom: 0.25rem;
+}
+
+.macro-puzzle-results-check {
+  font-size: 1.5rem;
+}
+
+.macro-puzzle-results-perfect {
+  font-size: 1rem;
+  color: #4a9c4a;
+  margin: 0 0 0.5rem 0;
+}
+
+.macro-puzzle-results-message {
+  font-size: 1rem;
+  color: #b0b0b0;
+  margin: 0 0 1rem 0;
+}
+
+.macro-puzzle-results-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.macro-puzzle-badge {
+  font-size: 0.8rem;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid #d4af37;
+  border-radius: 6px;
+  color: #d4af37;
+}
+
+.macro-puzzle-results-encourage {
+  font-size: 0.95rem;
+  color: #888888;
+  margin: 0 0 1.5rem 0;
+  line-height: 1.5;
+}
+
+.macro-puzzle-results-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  background-color: #d4af37;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.macro-puzzle-results-btn:hover {
+  background-color: #e0c04a;
+}

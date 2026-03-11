@@ -1,0 +1,154 @@
+.hero-autocomplete {
+  position: relative;
+  width: 100%;
+}
+
+.hero-autocomplete-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.hero-autocomplete-input {
+  flex: 1;
+  padding: 0.875rem 1rem;
+  padding-right: 3rem;
+  background-color: #252525;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+  width: 100%;
+}
+
+.hero-autocomplete-input:focus {
+  border-color: #4a4a4a;
+}
+
+.hero-autocomplete-input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.hero-autocomplete-input::placeholder {
+  color: #666666;
+}
+
+.hero-autocomplete-loading {
+  position: absolute;
+  right: 1rem;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #3a3a3a;
+  border-top-color: #d4af37;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.hero-autocomplete-error {
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  background-color: rgba(220, 53, 69, 0.2);
+  border: 1px solid rgba(220, 53, 69, 0.3);
+  border-radius: 4px;
+  color: #ff6b6b;
+  font-size: 0.875rem;
+}
+
+.hero-autocomplete-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: 0.25rem;
+  background-color: #252525;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+  max-height: 300px;
+  overflow-y: auto;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.hero-autocomplete-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.hero-autocomplete-item:last-child {
+  border-bottom: none;
+}
+
+.hero-autocomplete-item:hover,
+.hero-autocomplete-item.highlighted {
+  background-color: #2a2a2a;
+}
+
+.hero-autocomplete-item-icon-wrapper {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-autocomplete-item-name {
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.hero-autocomplete-no-results {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: 0.25rem;
+  padding: 1rem;
+  background-color: #252525;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+  color: #888888;
+  font-size: 0.875rem;
+  text-align: center;
+  z-index: 1000;
+}
+
+/* Scrollbar styling */
+.hero-autocomplete-dropdown::-webkit-scrollbar {
+  width: 8px;
+}
+
+.hero-autocomplete-dropdown::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+.hero-autocomplete-dropdown::-webkit-scrollbar-thumb {
+  background: #3a3a3a;
+  border-radius: 4px;
+}
+
+.hero-autocomplete-dropdown::-webkit-scrollbar-thumb:hover {
+  background: #4a4a4a;
+}

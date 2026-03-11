@@ -1,0 +1,41 @@
+.macro-puzzle {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 4rem;
+}
+
+.macro-puzzle-loading,
+.macro-puzzle-error {
+  color: #888888;
+  margin: 2rem 0;
+}
+
+.macro-puzzle-error {
+  color: #ff6b6b;
+}
+
+.macro-puzzle-header {
+  margin-bottom: 2rem;
+}
+
+.macro-puzzle-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #d4af37;
+  margin: 0 0 0.5rem 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+.macro-puzzle-subtitle {
+  font-size: 1rem;
+  color: #888888;
+  line-height: 1.5;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .macro-puzzle {
+    padding: 2rem 1.5rem 3rem;
+  }
+}

@@ -1,0 +1,16 @@
+.App {
+  min-height: 100vh;
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+.main-content {
+  padding: 0;
+}
+
+.page-placeholder {
+  padding: 4rem 2rem;
+  text-align: center;
+  color: #888888;
+  font-size: 1.5rem;
+}

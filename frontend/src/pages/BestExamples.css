@@ -1,0 +1,73 @@
+.best-examples {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 4rem;
+}
+
+.best-examples-header {
+  margin-bottom: 3rem;
+}
+
+.best-examples-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #d4af37;
+  margin: 0 0 0.5rem 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+.best-examples-subtitle {
+  font-size: 1rem;
+  color: #888888;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.best-examples-channel {
+  margin-top: 3rem;
+}
+
+.best-examples-channel-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #d4af37;
+  margin: 0 0 1.5rem 0;
+}
+
+.best-examples-channel-subtitle {
+  font-size: 0.9rem;
+  color: #888888;
+  margin: 0 0 1.5rem 0;
+}
+
+.best-examples-channel-link {
+  color: #d4af37;
+  text-decoration: none;
+}
+
+.best-examples-channel-link:hover {
+  text-decoration: underline;
+}
+
+.best-examples-channel-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.best-examples-channel-error {
+  color: #ff6b6b;
+  font-size: 0.9rem;
+  margin: 0 0 1rem 0;
+}
+
+@media (max-width: 900px) {
+  .best-examples {
+    padding: 2rem 1.5rem 3rem;
+  }
+
+  .best-examples-channel-grid {
+    grid-template-columns: 1fr;
+  }
+}

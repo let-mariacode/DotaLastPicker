@@ -1,0 +1,70 @@
+.best-examples-filters {
+  background-color: #252525;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+  padding: 1.5rem 2rem;
+  margin-bottom: 3rem;
+}
+
+.best-examples-filters-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #888888;
+  margin: 0 0 1rem 0;
+}
+
+.best-examples-filters-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #888888;
+}
+
+.best-examples-filters-row {
+  margin-bottom: 1.5rem;
+}
+
+.best-examples-filters-row:last-of-type {
+  margin-bottom: 0;
+}
+
+.best-examples-label {
+  display: block;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #888888;
+  margin-bottom: 0.5rem;
+}
+
+.best-examples-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.best-examples-chip {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #ffffff;
+  background-color: #252525;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.best-examples-chip:hover {
+  background-color: #2a2a2a;
+  border-color: #4a4a4a;
+}
+
+.best-examples-chip.active {
+  background-color: #2a2a2a;
+  border-color: #d4af37;
+  color: #d4af37;
+}

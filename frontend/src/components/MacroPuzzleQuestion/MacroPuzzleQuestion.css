@@ -1,0 +1,107 @@
+.macro-puzzle-question {
+  background-color: #252525;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+  padding: 1.5rem 2rem;
+  margin-bottom: 2rem;
+}
+
+.macro-puzzle-question-head {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.macro-puzzle-question-num {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.macro-puzzle-difficulty {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.2rem 0.5rem;
+  background-color: #8b7355;
+  color: #1a1a1a;
+  border-radius: 4px;
+}
+
+.macro-puzzle-question-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 1rem 0;
+}
+
+.macro-puzzle-video-wrap {
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #1a1a1a;
+}
+
+.macro-puzzle-video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  display: block;
+}
+
+.macro-puzzle-video-caption {
+  font-size: 0.8rem;
+  color: #666666;
+  margin: 0.35rem 0 0 0;
+  padding: 0 0.25rem;
+}
+
+.macro-puzzle-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.macro-puzzle-option {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  color: #e0e0e0;
+  background-color: #2a2a2a;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.macro-puzzle-option:hover {
+  border-color: #4a4a4a;
+  background-color: #303030;
+}
+
+.macro-puzzle-option.selected {
+  border-color: #d4af37;
+  background-color: #2a2a2a;
+  color: #ffffff;
+}
+
+.macro-puzzle-submit {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  background-color: #d4af37;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.macro-puzzle-submit:hover:not(:disabled) {
+  background-color: #e0c04a;
+}
+
+.macro-puzzle-submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

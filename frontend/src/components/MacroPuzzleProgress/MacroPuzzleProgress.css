@@ -1,0 +1,43 @@
+.macro-puzzle-progress-wrap {
+  margin-bottom: 2rem;
+  padding: 1rem 1.25rem;
+  background-color: #252525;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+}
+
+.macro-puzzle-progress-label {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #d4af37;
+  margin-bottom: 0.6rem;
+}
+
+.macro-puzzle-progress-bar {
+  height: 12px;
+  background-color: #1a1a1a;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 0.75rem;
+}
+
+.macro-puzzle-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #d4af37 0%, #e0c04a 100%);
+  border-radius: 6px;
+  transition: width 0.3s;
+}
+
+.macro-puzzle-progress-text {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.macro-puzzle-score {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #4a9c4a;
+  margin: 0.35rem 0 0 0;
+}

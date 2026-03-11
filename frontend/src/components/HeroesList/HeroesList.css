@@ -1,0 +1,118 @@
+.heroes-box {
+  background-color: #252525;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+  padding: 1.5rem;
+  min-height: 200px;
+}
+
+.heroes-box-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.enemy-title {
+  color: #dc3545;
+}
+
+.ally-title {
+  color: #28a745;
+}
+
+.heroes-count {
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.enemy-count {
+  color: #ff6b6b;
+}
+
+.ally-count {
+  color: #51cf66;
+}
+
+.no-heroes {
+  font-size: 0.875rem;
+  color: #666666;
+}
+
+.enemy-text {
+  color: #ff6b6b;
+}
+
+.ally-text {
+  color: #51cf66;
+}
+
+.heroes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.hero-tag {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.hero-tag-content {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.hero-tag-icon-wrapper {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-tag-name {
+  font-weight: 500;
+}
+
+.enemy-tag {
+  background-color: rgba(220, 53, 69, 0.2);
+  color: #ff6b6b;
+  border: 1px solid rgba(220, 53, 69, 0.3);
+}
+
+.ally-tag {
+  background-color: rgba(40, 167, 69, 0.2);
+  color: #51cf66;
+  border: 1px solid rgba(40, 167, 69, 0.3);
+}
+
+.remove-hero-btn {
+  background: none;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  font-size: 1.25rem;
+  line-height: 1;
+  padding: 0;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+
+.remove-hero-btn:hover {
+  opacity: 1;
+}

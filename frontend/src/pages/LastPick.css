@@ -1,0 +1,53 @@
+.last-pick {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 4rem;
+}
+
+.last-pick-header {
+  margin-bottom: 3rem;
+}
+
+.last-pick-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #d4af37;
+  margin-bottom: 0.5rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+}
+
+.last-pick-subtitle {
+  font-size: 1rem;
+  color: #888888;
+  line-height: 1.5;
+}
+
+.hero-input-section {
+  margin-bottom: 2.5rem;
+}
+
+.heroes-display-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.error-message {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background-color: #3a1f1f;
+  border: 1px solid #d32f2f;
+  border-radius: 8px;
+  color: #ff6b6b;
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+@media (max-width: 768px) {
+  .heroes-display-section {
+    grid-template-columns: 1fr;
+  }
+}
